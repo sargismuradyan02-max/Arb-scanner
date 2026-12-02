@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-02T09:38:55.600607+00:00",
+  "fetched": "2026-12-02T11:59:32.169756+00:00",
   "sources": [
     {
       "name": "SwapGo public indicative averages",
@@ -8,7 +8,7 @@
           "name": "Yerevan indicative average",
           "pair": "USDT/AMD",
           "buy": 354.0,
-          "sell": 365.0
+          "sell": 366.0
         },
         {
           "name": "Yerevan indicative average",
@@ -26,7 +26,7 @@
           "name": "Yerevan indicative average",
           "pair": "RUB/AMD",
           "buy": 4.22,
-          "sell": 4.27
+          "sell": 4.26
         },
         {
           "name": "Yerevan indicative average",
@@ -37,8 +37,8 @@
         {
           "name": "Yerevan indicative average",
           "pair": "GBP/AMD",
-          "buy": 464.0,
-          "sell": 483.0
+          "buy": 463.0,
+          "sell": 482.0
         }
       ]
     },
