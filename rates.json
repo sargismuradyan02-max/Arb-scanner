@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-03T07:58:25.078409+00:00",
+  "fetched": "2026-12-03T10:46:36.948295+00:00",
   "sources": [
     {
       "name": "SwapGo public indicative averages",
@@ -20,7 +20,7 @@
           "name": "Yerevan indicative average",
           "pair": "EUR/AMD",
           "buy": 386.0,
-          "sell": 392.0
+          "sell": 391.0
         },
         {
           "name": "Yerevan indicative average",
