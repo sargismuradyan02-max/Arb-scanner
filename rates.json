@@ -1,10 +1,46 @@
 {
-  "fetched": "2026-12-08T09:48:04.016462+00:00",
+  "fetched": "2026-12-08T10:44:52.610457+00:00",
   "sources": [
     {
       "name": "SwapGo public indicative averages",
-      "error": "HTTP Error 429: Too Many Requests",
-      "rows": []
+      "rows": [
+        {
+          "name": "Yerevan indicative average",
+          "pair": "USDT/AMD",
+          "buy": 353.0,
+          "sell": 366.0
+        },
+        {
+          "name": "Yerevan indicative average",
+          "pair": "USD/AMD",
+          "buy": 358.0,
+          "sell": 361.0
+        },
+        {
+          "name": "Yerevan indicative average",
+          "pair": "EUR/AMD",
+          "buy": 388.0,
+          "sell": 392.0
+        },
+        {
+          "name": "Yerevan indicative average",
+          "pair": "RUB/AMD",
+          "buy": 4.19,
+          "sell": 4.24
+        },
+        {
+          "name": "Yerevan indicative average",
+          "pair": "GEL/AMD",
+          "buy": 138.0,
+          "sell": 140.0
+        },
+        {
+          "name": "Yerevan indicative average",
+          "pair": "GBP/AMD",
+          "buy": 462.0,
+          "sell": 481.0
+        }
+      ]
     },
     {
       "name": "CB.am reference rates",
