@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-15T09:29:05.570510+00:00",
+  "fetched": "2026-12-15T11:13:14.049494+00:00",
   "sources": [
     {
       "name": "SwapGo public indicative averages",
@@ -37,7 +37,7 @@
         {
           "name": "Yerevan indicative average",
           "pair": "GBP/AMD",
-          "buy": 458.0,
+          "buy": 457.0,
           "sell": 476.0
         }
       ]
