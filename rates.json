@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-18T13:55:44.488512+00:00",
+  "fetched": "2026-12-18T14:50:17.771653+00:00",
   "sources": [
     {
       "name": "SwapGo public indicative averages",
@@ -8,7 +8,7 @@
           "name": "Yerevan indicative average",
           "pair": "USDT/AMD",
           "buy": 352.0,
-          "sell": 363.0
+          "sell": 364.0
         }
       ]
     },
