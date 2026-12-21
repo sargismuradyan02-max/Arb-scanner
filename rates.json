@@ -1,10 +1,16 @@
 {
-  "fetched": "2026-12-21T05:46:21.681330+00:00",
+  "fetched": "2026-12-21T06:48:35.258629+00:00",
   "sources": [
     {
       "name": "SwapGo public indicative averages",
-      "error": "HTTP Error 429: Too Many Requests",
-      "rows": []
+      "rows": [
+        {
+          "name": "Yerevan indicative average",
+          "pair": "USDT/AMD",
+          "buy": 351.0,
+          "sell": 363.0
+        }
+      ]
     },
     {
       "name": "CB.am reference rates",
