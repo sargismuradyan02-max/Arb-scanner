@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-29T08:13:41.193654+00:00",
+  "fetched": "2026-12-29T16:38:29.941796+00:00",
   "sources": [
     {
       "name": "SwapGo public indicative averages",
@@ -18,20 +18,20 @@
         {
           "name": "Reference only, not exchange quote",
           "pair": "USD/AMD",
-          "buy": 356.94,
-          "sell": 356.94
+          "buy": 357.23,
+          "sell": 357.23
         },
         {
           "name": "Reference only, not exchange quote",
           "pair": "EUR/AMD",
-          "buy": 381.28,
-          "sell": 381.28
+          "buy": 381.38,
+          "sell": 381.38
         },
         {
           "name": "Reference only, not exchange quote",
           "pair": "RUB/AMD",
-          "buy": 4.3376,
-          "sell": 4.3376
+          "buy": 4.3385,
+          "sell": 4.3385
         }
       ]
     }
